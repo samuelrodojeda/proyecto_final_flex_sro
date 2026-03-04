@@ -1,0 +1,119 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #002dc1;
+    padding: 1%;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    position: sticky;
+    top: 0;
+}
+
+.izquierda{
+    display: flex;
+    gap: 50px;
+    flex: 1;
+}
+
+.titulo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.titulo-rocket{
+    color: white;
+}
+
+.titulo-league{
+    color: #45ffff;
+}
+
+.menu{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #45ffff;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: white;
+    color: #002dc1;
+}
+
+.bola{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.bola img{
+    width: 40px;
+}
+
+.bola span{
+    margin-left: 5px;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+}
+.hero-imagen img{
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    
+}
+
+.cajas{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+    flex-wrap: wrap;
+    padding-top: 1%;
+    padding-bottom: 2%;
+}
+.producto:hover{
+    transform: translateY(-10px);
+}
+
+.producto{
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+    border-radius: 20px;
+    text-align: left;
+    padding: 20px;
+}
+
+.producto img{
+    height: 150px;
+    border-radius: 10px;
+}
+
+.producto-pie{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #002dc1;
+    color: white;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    padding: 1%;
+}
+
+.footer img{
+    width: 40px;
+}
